@@ -1577,8 +1577,10 @@ export function desabilitarCampos() {
             "Chave_pix",
             "pag_antecipado",
             "Datas",
-            "Valor"
+            "Valor",
+            "Justificativa"
         ];
+        aTagsParaManterHabilitados = ["gallery-item"];
     }else
     {
         aTagsParaManterHabilitados = ["gallery-item"];

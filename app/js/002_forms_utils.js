@@ -1907,7 +1907,7 @@ function criarCartaoAnexo(item) {
     // novos já estão na máquina do usuário, portanto sua miniatura não gera
     // tráfego adicional.
     if (item.origem === 'novo') void preencherMiniatura(item, abertura);
-    if (paginaPermiteAlterarAnexos()) {
+    if (paginaPermiteAlterarAnexos() && (globais.pag !== 'confirmar_compra' || item.origem === 'novo')) {
         const acoes = document.createElement('div');
         acoes.className = 'anexo-item__acoes';
         acoes.appendChild(criarAcaoAnexo({
